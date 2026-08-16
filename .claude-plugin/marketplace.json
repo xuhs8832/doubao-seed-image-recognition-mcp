@@ -1,0 +1,17 @@
+{
+  "name": "doubao-image-recognition",
+  "owner": {
+    "name": "xhsen"
+  },
+  "metadata": {
+    "description": "Public marketplace for the doubao image recognition MCP plugin",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "doubao-image-recognition",
+      "source": "./",
+      "description": "MCP server for image understanding (caption + OCR) via doubao-seed-2.1-turbo on Volcano Ark"
+    }
+  ]
+}
